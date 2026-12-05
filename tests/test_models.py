@@ -4,8 +4,14 @@ import dataclasses
 
 import pytest
 
-from picoscope_mso import PS2000A_RANGES_MV, ModelSpec, UnsupportedModelError, identify_model
-from picoscope_mso import models, sdk
+from picoscope_mso import (
+    PS2000A_RANGES_MV,
+    ModelSpec,
+    UnsupportedModelError,
+    identify_model,
+    models,
+    sdk,
+)
 
 # A made-up model; the real entries come from the bench.
 SPEC = ModelSpec(
