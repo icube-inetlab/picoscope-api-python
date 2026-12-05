@@ -1,0 +1,13 @@
+# Lint rules of the consuming project (icube-inetlab/monitoring), which leaves
+# this repository out of its own lint: errors, pyflakes and import order,
+# stated in full since ruff's default set changes between releases.
+line-length = 100
+# The test helpers (tests/fake_picosdk.py) are first-party.
+src = [".", "tests"]
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[lint.isort]
+# The checkout's root is the package itself: src cannot find it by name.
+known-first-party = ["picoscope_mso"]
